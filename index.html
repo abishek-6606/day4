@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Profile Card Manager</h1>
+        <p>Interactive DOM Manipulation with JavaScript Modules</p>
+    </header>
+
+    <main>
+        <div class="status">
+            <span id="profileCount">0</span> Profiles Created
+        </div>
+
+        <div class="buttons">
+            <button id="addProfileBtn" class="btn green">+ Add Profile</button>
+            <button id="clearAllBtn" class="btn red">🗑 Clear All</button>
+        </div>
+
+        <div id="cardContainer" class="card-container">
+            <p class="no-data">No profiles yet. Click "Add Profile" to get started 🎯</p>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Add New Profile</h2>
+            <label>Name</label>
+            <input type="text" id="nameInput">
+            <label>Role</label>
+            <input type="text" id="roleInput">
+            <label>Card Color</label>
+            <input type="color" id="colorInput">
+
+            <div class="modal-actions">
+                <button id="cancelBtn" class="btn red">Cancel</button>
+                <button id="saveBtn" class="btn green">Save Profile</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
